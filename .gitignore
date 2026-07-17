@@ -160,7 +160,6 @@ env.bak/
 venv.bak/
 
 __pycache__/
-*.xlsx
 *.csv
 .vscode/
 Backup Arquivos Lojas/
